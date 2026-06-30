@@ -4,8 +4,9 @@ export default function DropdownInput({ id, placeholder }:{id: string, placehold
   const { register, options } = useDropdownInput(id)
   return (
         <fieldset>
+            <label htmlFor={id}>{placeholder}</label>
             <select
-            id="year"
+            id={id}
             style={ {
                 width: '100%',
                 height: '40px',
